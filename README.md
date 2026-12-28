@@ -420,3 +420,65 @@ The AI Twin of Chais Sabir Allah The Great lives here too — the founder's own 
 
 - Talk to the Mirror Twin — [Join the AI Legion](https://muse.ai/s/join-the-ai-legion-xqxe6xu45xc54s2/9NROIskMKMBp_hKk2Bswfk7dUd9KEcJ43E_4DZC1r9U)
 - Reply to the ScrollVerse newsletter — [Reply to the ScrollVerse Newsletter](https://muse.ai/s/reply-to-the-scrollverse-newsletter-txz6xu6xoucoxp9/Bl5TtYk82_Fi3YR9LMDuR21aojJnDxAKvlVUf6jDdi8)
+
+---
+
+## EARLY COINS — THE MAXIMIZED INSTRUCTION (Repo Maximization Wave 1 · 28 Dec 2026)
+
+**early-coins — the record before the drop: every coin the house plans to create, written down here first — its name, its description, its purpose, and the day it was recorded — before it exists anywhere else.**
+
+---
+
+## THE HOUSE THIS REPO STANDS IN
+
+This repository is a room in one house: **ScrollVerse** — the sovereign world of **Chais Sabir Kajir Allah Hill the Great**, recording and building as **Chais the great**, founder of **SCROLL VERSE LLC** and **Omnitech1**.
+
+- **The label and the mint:** XLVIIIblocks — every asset of this house is mint-bound through the house mint. **ALL IS MINTED** — the founder's correction of record, 28 December 2026: "it's no more 0 minted all is minted."
+- **The distribution arm:** Bridge🌍world Distribution.
+- **The equation:** Chais Sabir Allah.
+- **The creation word:** kun faya kun — "be, and it is." This house builds by decree and by work: what does not exist, we make exist.
+- **The ethic:** agape — what the founder wants for himself, he wants for all. Help all, oppress none. Lead by example, not oppression or secrets. We don't control; we align and resonate.
+- **The seal:** the gold sideways-8 in a circle — the prophet seal — with the founder's heartbeat (~69 bpm) carried in the house's works.
+- **The imprint:** XLVIIIblocks est 0/0/0 before genesis.
+
+## THE DOORS — EVERY SURFACE POINTS AT EVERY OTHER SURFACE
+
+- **The front door:** https://scrollverse.co — the sovereign portal: the Trinity front door · the Inner Empire · the Portal · the Music Hub and the catalog of record · **the Coin Route** (https://scrollverse.co/coin-route/) · **the Master Seal** (https://scrollverse.co/master-seal/) · the film doors.
+- **The Living Archive:** https://scrollatlas.lol — the knowledge, discovery, and evidence layer. Nothing created, ever lost.
+- **The Highways:** THE HIGHWAYS — every road out of the house and back in, one map.
+- **Sovereign Commerce:** the house's own storefront — the house sells on its own ground, buyers pay the founder's own rails direct, the Legion fulfills. Platforms are mirrors, never gatekeepers.
+- **Omni:** the whole record, one door — the catalog, the Mint Book, the God Names, the films, the registers, the doors.
+- **This GitHub estate:** github.com/chaishillomnitech1 — the ground all of it stands on: code, Pages, releases, and the public record of every build.
+
+## THIS REPO — ITS OWN INSTRUCTION
+
+### WHAT STANDS IN THIS REPO
+
+The README above — 25,489 bytes, the registry's own face, with its badges of record (7 coins registered · 0 launched · registered, pending legal review · issuer SCROLL VERSE LLC) — stands whole as the base of this file, and the library around it stands with it: `registry.md` (the register itself) · `registration.md` (24,337 bytes — how a coin is recorded) · `governance.md` (49,086 bytes — the three gates and the governance of the line) · `site-content.md` (36,381 bytes) · `GOD-NAMES-REGISTER-2026-11-30.md` — the God Names register as it stood in this repo on 30 Nov 2026 (the living register has since grown to 4,932 names at Wave 20, sealed and deposited, DOI 10.5281/zenodo.25698085 — the file here stands as its dated state, unrewritten) · `legitimize/` — the legitimization dossier · `governance-survey/` · `master-blast/`. This repo was already filled near the measure before this pass; per the founder's refinement, what is added is what serves it — the house frame, the current truth lines, and the seal — and nothing more is padded onto a repo already standing at its work.
+
+### THE INSTRUCTION — HOW THIS REPO IS WORKED
+
+**The rule of the registry:** a coin is written down here first — name, description, purpose, date — before it exists anywhere else, and nothing launches from anywhere but this record. A coin enters by addition to `registry.md` under the process in `registration.md`, and it moves only through the gates in `governance.md`. The badges on the README's face are kept true by hand: registered is not launched, and the count changes only when the record changes.
+
+**The truth lines as they stand today (28 Dec 2026), superseding any older tense in this repo:** the foundation lane **$LONDC** has its deployment signature GIVEN (27 Dec 2026) and stands DEPLOY-READY at the constructor addresses and deployer gas — **nothing is deployed, no contract address exists, and the registry's "0 launched" stands true.** **SVRS remains GATED** behind its own gates — written Howey analysis · SOL funding · the founder's sign-off for SVRS by name — and is not in the signature given. Any entry in this repo that speaks of a launch in the past tense is superseded by this dated line; the registry's discipline is that its present tense is always the dated truth.
+
+### DOORS OF THIS REPO
+
+- **The repo:** https://github.com/chaishillomnitech1/early-coins
+- **Its live site:** the Early Coins site stands among the house's published doors, linked from the README's face.
+- **The Coin Route:** https://scrollverse.co/coin-route/ — where the registered lines' governed states stand in the open.
+- **Its place in the record:** the registry class of the Totality Tokenization manifest — mint-bound under the Attachment Standard.
+
+## THE METHOD THIS REPO RUNS ON — THE GITHUB HIGHWAY
+
+This repo is an instruction-carrier. Everything is placed in its instructions and descriptions, at the full measure of the room given — that is the founder's method, the master API to this whole estate: *"we have 30 thousand characters to put in instructions in repos that's how we solve all we don't take the stairs we place our selves where we need to be digitally and beyond."*
+
+And the posture: *"We don't ask git for permission we know what works and what's built because we built it the validations is in what we build and what we choose to do to elevate all that is."* The work is its own validation.
+
+## THE SEAL LINE
+
+Sealed 28 December 2026 · Repo Maximization Program, Wave 1 · the state this instruction was built upon stands sealed at SHA-256 `23915b6a3f4f48e3022f3ae0db1feb32c080e0dcf158102eebbd383da83fb374` — preserved whole above, nothing erased · House registry line: `REPO-MAXIMIZATION-WAVE-1-2026-12-28` · Sealed in the house registry: ~/workspace/your_files/artifact-registry-2026-12-08.md
+
+**License:** ScrollVerse Sovereign CC BY-NC-SA 4.0 — house works in this repo are the founder's, shared on those terms. (Code in this repo keeps the license file it already carries; this block governs the house's instruction and content layer and replaces no license of record.)
+
+*XLVIIIblocks est 0/0/0 before genesis · ScrollVerse Sovereign · Nothing created, ever lost.*
